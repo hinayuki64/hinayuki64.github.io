@@ -30,8 +30,8 @@
 
 ## ローカル確認
 
-- `npm run dev`: live-server(http://localhost:8000)。手軽だが Jekyll include は展開されない。
-- `bundle exec jekyll serve`: include まで含めて確認したいとき。
+- `bundle exec jekyll serve --livereload`(http://localhost:4000)。include も展開され、保存で自動リロードされる。
+- 以前使っていた live-server は依存に既知の脆弱性があり更新も止まっているため外した。npm での開発サーバーは戻さない。
 
 ## Git
 

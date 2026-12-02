@@ -27,13 +27,11 @@ GitHub Pages 向けの研究者ホームページひな型です。
 ファイルを保存するとブラウザが自動でリロードされます。
 
 ```bash
-npm install
-npm run dev
+bundle install
+bundle exec jekyll serve --livereload
 ```
 
-http://localhost:8000 が開き、`index.html` / `css/` / `js/` / `assets/` の変更を監視します。
-
-ビルド不要の静的サイトなので、GitHub Pages への公開には `node_modules` は不要です（push しなくて OK）。
+http://localhost:4000 で確認できます。Jekyll include（フッター・アナリティクス）も本番と同じく展開されます。
 
 ## 構成
 
@@ -43,7 +41,7 @@ http://localhost:8000 が開き、`index.html` / `css/` / `js/` / `assets/` の�
 ├── css/style.css   # スタイル
 ├── js/main.js      # ナビ・論文フィルター
 ├── assets/         # 画像・PDF など
-├── package.json    # 開発用（ホットリロード）
+├── Gemfile         # 開発用（ローカル確認の Jekyll）
 └── README.md
 ```
 

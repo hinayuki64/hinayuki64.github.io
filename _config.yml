@@ -5,8 +5,6 @@ goatcounter: hinayuki64
 
 exclude:
   - node_modules
-  - package.json
-  - package-lock.json
   - README.md
   - DESIGN_PLAN.md
   - CLAUDE.md
