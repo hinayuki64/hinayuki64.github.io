@@ -4,11 +4,14 @@
 
 ## 構成
 
-- `index.html`(日本語)と `en/index.html`(英語)の 2 ページ。**構造・クラス名の変更は必ず両方に入れる**(文言だけ言語ごとに変える)。
+- 4 ページ構成。`/` はクリエイター向け(動画編集・note・趣味)、`/research/` は研究者向け(自己紹介・スキル・経歴)。
+  - 日本語: `index.html`, `research/index.html` / 英語: `en/index.html`, `en/research/index.html`
+  - **構造・クラス名の変更は必ず日英の両方に入れる**(文言だけ言語ごとに変える)。お知らせ・連絡先はページごとに中身が違う。
+  - 互いのページへはナビの末尾(とクリエイター側ヒーローの `.hero-sublink`)からリンクする。
 - `css/style.css`: 共通 CSS。色・フォントは `:root` の CSS 変数に集約。
 - `js/main.js`: 共通 JS(IIFE。モバイルナビ・論文フィルター・ナビのアクティブ表示・フェードイン)。
 - `_includes/footer.html`, `_includes/analytics.html`: Jekyll include。各ページ先頭の front matter(`---` 2 行)は消さない。
-- `assets/`: 画像・PDF。`en/` からは `../assets/...`、`../css/...` で参照。
+- `assets/`: 画像・PDF。`en/`・`research/` からは `../assets/...`、`en/research/` からは `../../assets/...` で参照(CSS・JS も同様)。
 - `DESIGN_PLAN.md`: デザイン仕様書(トークン、各セクションの実装、決定事項の履歴 §4)。デザインを触る前に該当箇所を読む。
 
 ## やらないこと
