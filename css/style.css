@@ -274,6 +274,18 @@ h2.section-title,
   margin: 0 0 1.25rem;
 }
 
+.hero h1 rt {
+  font-family: var(--font-sans);
+  font-size: 0.26em;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--color-on-ink-muted);
+}
+
+.hero-label + h1:has(ruby) {
+  margin-top: 1.5rem;
+}
+
 .hero-affiliation,
 .hero-bio {
   color: var(--color-on-ink-muted);
@@ -308,6 +320,21 @@ h2.section-title,
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
+}
+
+.hero-sublink {
+  margin: 1.5rem 0 0;
+  font-size: 0.9rem;
+}
+
+.hero-sublink a {
+  color: var(--color-on-ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-sublink a:hover {
+  color: var(--color-accent-bright);
 }
 
 .btn {
@@ -1055,6 +1082,20 @@ h2.section-title,
   .channel-card:hover {
     transform: none;
   }
+}
+
+/* note */
+.note-main {
+  margin-top: 2rem;
+}
+
+.note-main > p {
+  line-height: 1.8;
+  margin: 0 0 1.5rem;
+}
+
+.note-main .note-first {
+  margin: 0 0 1.5rem;
 }
 
 /* Footer */
