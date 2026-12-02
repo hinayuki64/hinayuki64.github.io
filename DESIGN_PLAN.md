@@ -25,8 +25,8 @@
   - JS 無効でも全コンテンツが見えること(フェードインは JS 有効時のみ隠す)。
   - このファイルは `_config.yml` の `exclude` に追加済み(公開サイトには含まれない)。
 - **ローカル確認**
-  - 最も手軽: `npm install && npm run dev`(live-server、ポート 8000)。ただし Jekyll include(`footer`/`analytics`)は展開されない。
-  - Jekyll で確認する場合: `bundle install && bundle exec jekyll serve`(`Gemfile` あり)。
+  - `bundle install && bundle exec jekyll serve --livereload`(ポート 4000、`Gemfile` あり)。Jekyll include(`footer`/`analytics`)も展開される。
+  - 以前の `npm run dev`(live-server)は依存の脆弱性のため撤去済み。
 
 ---
 
