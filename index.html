@@ -50,47 +50,10 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-bg" aria-hidden="true">
-        <svg class="hero-graph" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <defs>
-            <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-              <circle cx="1" cy="1" r="1" fill="currentColor" opacity=".18"/>
-            </pattern>
-            <linearGradient id="fade" x1="0" x2="1">
-              <stop offset="0" stop-color="#0f172a" stop-opacity="1"/>
-              <stop offset=".45" stop-color="#0f172a" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <rect width="1200" height="600" fill="url(#dots)"/>
-          <!-- 二部グラフ: 左列 L1-L5、右列 R1-R5 -->
-          <g stroke="currentColor" stroke-width="1.5" fill="none" opacity=".35" class="hero-graph-edges">
-            <path d="M700 120 C 820 120, 880 180, 1000 180"/>
-            <path d="M700 120 C 820 120, 880 300, 1000 300"/>
-            <path d="M700 210 C 820 210, 880 120, 1000 120"/>
-            <path d="M700 300 C 820 300, 880 420, 1000 420"/>
-            <path d="M700 300 C 820 300, 880 240, 1000 240"/>
-            <path d="M700 390 C 820 390, 880 480, 1000 480"/>
-            <path d="M700 480 C 820 480, 880 360, 1000 360"/>
-          </g>
-          <!-- マッチした辺(強調) -->
-          <g stroke="#f59e0b" stroke-width="2.5" fill="none" opacity=".9" class="hero-graph-matched">
-            <path d="M700 210 C 820 210, 880 120, 1000 120"/>
-            <path d="M700 300 C 820 300, 880 240, 1000 240"/>
-            <path d="M700 480 C 820 480, 880 360, 1000 360"/>
-          </g>
-          <g fill="#0f172a" stroke="currentColor" stroke-width="2" class="hero-graph-nodes">
-            <circle cx="700" cy="120" r="7"/><circle cx="700" cy="210" r="7"/><circle cx="700" cy="300" r="7"/><circle cx="700" cy="390" r="7"/><circle cx="700" cy="480" r="7"/>
-            <circle cx="1000" cy="120" r="7"/><circle cx="1000" cy="180" r="7"/><circle cx="1000" cy="240" r="7"/><circle cx="1000" cy="300" r="7"/><circle cx="1000" cy="360" r="7"/><circle cx="1000" cy="420" r="7"/><circle cx="1000" cy="480" r="7"/>
-          </g>
-          <!-- 左側をフェードさせて本文の可読性を確保 -->
-          <rect width="1200" height="600" fill="url(#fade)"/>
-        </svg>
-      </div>
       <div class="container hero-inner">
         <div class="hero-text">
           <p class="hero-label">Project Researcher</p>
           <h1>棚橋 悠</h1>
-          <p class="hero-tagline">経済学の理論を、社会で動かす。</p>
           <p class="hero-affiliation">
             東京大学大学院経済学研究科 松井研究室 特任研究員<br>
             東京大学マーケットデザインセンター(UTMD) リサーチアシスタント
@@ -101,10 +64,6 @@
             <a href="assets/cv.pdf" class="btn btn-outline">CV (PDF)</a>
             <!-- <a href="https://scholar.google.com/" class="btn btn-outline" target="_blank" rel="noopener">Google Scholar</a> -->
           </div>
-          <a class="hero-latest" href="#news">
-            <span class="hero-latest-tag">Latest</span>
-            <span>10/10 JJF2026 チャンピオンシップ チーム部門 優勝</span>
-          </a>
         </div>
         <figure class="hero-photo">
           <picture>
@@ -112,14 +71,6 @@
             <img src="assets/profile.jpg" alt="Yu TANAHASHI のプロフィール写真" width="320" height="400">
           </picture>
         </figure>
-      </div>
-      <div class="container">
-        <ul class="hero-stats reveal">
-          <li><span class="stat-value">16<small>年</small></span><span class="stat-label">ジャグリング歴</span></li>
-          <li><span class="stat-value">100<small>%</small></span><span class="stat-label">JR全線 完乗(2024.06)</span></li>
-          <!-- 訪問済み市区町村数: ここを更新 -->
-          <li><span class="stat-value">1,335<small>/1,747</small></span><span class="stat-label">訪問済み市区町村</span></li>
-        </ul>
       </div>
     </section>
 
@@ -256,7 +207,7 @@
           <article class="hobby-item">
             <h3 class="hobby-title">鉄道・旅行</h3>
             <p>
-              物心ついた時から鉄道に乗るのが大好き。2019年8月から2024年6月にかけて、日本のすべてのJR線を完乗した。今後は私鉄の全線完乗と、日本の全市区町村に訪問することを目指して旅を続けている。
+              物心ついた時から鉄道に乗るのが大好き。2019年8月から2024年6月にかけて、日本のすべてのJR線を完乗。2026年11月には私鉄を含む日本のすべての鉄道を完乗した。現在は日本の全市区町村に訪問することを目指して旅を続けている。
             </p>
           </article>
         </div>
@@ -264,7 +215,7 @@
     </section>
 
     <!-- Video Editing -->
-    <section id="video" class="section section-ink">
+    <section id="video" class="section">
       <div class="container reveal">
         <h2 class="section-title"><span class="section-num" aria-hidden="true">04</span>動画編集</h2>
         <div class="video-grid">
@@ -282,7 +233,6 @@
               </p>
               <div class="video-request-links">
                 <a class="btn btn-primary" href="mailto:ytana795.clubpassing@gmail.com?subject=%E5%8B%95%E7%94%BB%E7%B7%A8%E9%9B%86%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC">動画編集を依頼する</a>
-                <a class="btn btn-outline" href="https://www.youtube.com/@hinayuki64" target="_blank" rel="noopener">YouTube チャンネルを見る</a>
               </div>
             </div>
           </div>
@@ -408,16 +358,10 @@
     <section id="education" class="section">
       <div class="container reveal">
         <h2 class="section-title"><span class="section-num" aria-hidden="true">05</span>学歴・職歴</h2>
-        <ul class="route-legend" aria-label="路線色の凡例">
-          <li style="--line: var(--line-utokyo)">東京大学</li>
-          <li style="--line: var(--line-yahoo)">ヤフー</li>
-          <li class="is-dual" style="--line: var(--line-yahoo); --line-2: var(--line-line)">LINEヤフー</li>
-          <li style="--line: var(--line-atrae)">アトラエ</li>
-        </ul>
 
         <h3 class="timeline-group-title">職歴</h3>
         <ol class="timeline route-map">
-          <li class="timeline-item reveal is-current" style="--line: var(--line-utokyo)">
+          <li class="timeline-item reveal is-current">
             <time class="timeline-period" datetime="2026-06">
               <span class="timeline-period-from">2026.06</span>
               <span class="timeline-period-to">現在</span>
@@ -431,7 +375,7 @@
               </ul>
             </div>
           </li>
-          <li class="timeline-item reveal is-current" style="--line: var(--line-utokyo)">
+          <li class="timeline-item reveal is-current">
             <time class="timeline-period" datetime="2026-05">
               <span class="timeline-period-from">2026.05</span>
               <span class="timeline-period-to">現在</span>
@@ -445,7 +389,7 @@
               </ul>
             </div>
           </li>
-          <li class="timeline-item reveal is-transfer" style="--line: var(--line-atrae)">
+          <li class="timeline-item reveal">
             <time class="timeline-period" datetime="2024-08/2026-04">
               <span class="timeline-period-from">2024.08</span>
               <span class="timeline-period-to">2026.04</span>
@@ -458,7 +402,7 @@
               </ul>
             </div>
           </li>
-          <li class="timeline-item reveal is-dual" style="--line: var(--line-yahoo); --line-2: var(--line-line)">
+          <li class="timeline-item reveal">
             <time class="timeline-period" datetime="2023-10/2024-07">
               <span class="timeline-period-from">2023.10</span>
               <span class="timeline-period-to">2024.07</span>
@@ -472,7 +416,7 @@
               </ul>
             </div>
           </li>
-          <li class="timeline-item reveal" style="--line: var(--line-yahoo)">
+          <li class="timeline-item reveal">
             <time class="timeline-period" datetime="2022-04/2023-09">
               <span class="timeline-period-from">2022.04</span>
               <span class="timeline-period-to">2023.09</span>
@@ -490,7 +434,7 @@
 
         <h3 class="timeline-group-title">学歴</h3>
         <ol class="timeline route-map">
-          <li class="timeline-item reveal" style="--line: var(--line-utokyo)">
+          <li class="timeline-item reveal">
             <time class="timeline-period" datetime="2020-04/2022-03">
               <span class="timeline-period-from">2020.04</span>
               <span class="timeline-period-to">2022.03</span>
@@ -504,7 +448,7 @@
               </ul>
             </div>
           </li>
-          <li class="timeline-item reveal" style="--line: var(--line-utokyo)">
+          <li class="timeline-item reveal">
             <time class="timeline-period" datetime="2016-04/2020-03">
               <span class="timeline-period-from">2016.04</span>
               <span class="timeline-period-to">2020.03</span>
