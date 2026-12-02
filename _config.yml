@@ -9,6 +9,7 @@ exclude:
   - package-lock.json
   - README.md
   - DESIGN_PLAN.md
+  - CLAUDE.md
   - .gitignore
   - Gemfile
   - Gemfile.lock

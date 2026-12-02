@@ -1,0 +1,36 @@
+# CLAUDE.md
+
+研究者個人ホームページ(GitHub Pages / Jekyll)。ビルドツールなしの素の HTML/CSS/JS。
+
+## 構成
+
+- `index.html`(日本語)と `en/index.html`(英語)の 2 ページ。**構造・クラス名の変更は必ず両方に入れる**(文言だけ言語ごとに変える)。
+- `css/style.css`: 共通 CSS。色・フォントは `:root` の CSS 変数に集約。
+- `js/main.js`: 共通 JS(IIFE。モバイルナビ・論文フィルター・ナビのアクティブ表示・フェードイン)。
+- `_includes/footer.html`, `_includes/analytics.html`: Jekyll include。各ページ先頭の front matter(`---` 2 行)は消さない。
+- `assets/`: 画像・PDF。`en/` からは `../assets/...`、`../css/...` で参照。
+- `DESIGN_PLAN.md`: デザイン仕様書(トークン、各セクションの実装、決定事項の履歴 §4)。デザインを触る前に該当箇所を読む。
+
+## やらないこと
+
+- npm パッケージやビルドステップ(Sass、バンドラ等)を追加しない。
+- `_includes/analytics.html` に触らない。
+- 経歴・自己紹介などの既存の文章を勝手に書き換えない。内容の変更はユーザーの指示があるときだけ。
+- 公開したくないファイル(仕様書・メモなど)を追加したら `_config.yml` の `exclude` にも足す。
+
+## 守ること
+
+- アクセシビリティ: 見出し階層、`aria-*`、フォーカス可視、本文コントラスト 4.5:1 以上、`prefers-reduced-motion` 対応。
+- JS 無効でも全コンテンツが見えること。
+- ブレークポイントは `1100px`(ナビ折りたたみ)と `768px`(1 カラム化)を踏襲。
+- 現在のデザイン方針は「落ち着かせる」。装飾・色数を増やす変更は避ける(経緯は DESIGN_PLAN.md §4 #14〜#18)。
+
+## ローカル確認
+
+- `npm run dev`: live-server(http://localhost:8000)。手軽だが Jekyll include は展開されない。
+- `bundle exec jekyll serve`: include まで含めて確認したいとき。
+
+## Git
+
+- コミットメッセージは日本語・1 行・句点終わり(例: `ヒーローのキャッチコピーを削除する。`)。
+- `main` に直接コミットせず、作業ブランチを切って PR にする。
